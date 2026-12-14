@@ -17,7 +17,7 @@ import ProtectedRoute from './pages/admin/ProtectedRoute';
 
 const Portfolio = () => {
   return (
-    <main className='bg-background'>
+    <main>
 
       {/* ======== NAVBAR ======== */}
       <Navbar/>
